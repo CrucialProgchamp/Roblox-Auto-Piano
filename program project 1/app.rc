@@ -1,2 +1,0 @@
-// app.rc - the icon built into the .exe (piano.ico must be in the same folder)
-1 ICON "piano.ico"
